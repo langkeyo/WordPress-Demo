@@ -1,0 +1,45 @@
+# WordPress demo sandbox (no upstream history)
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# PHP / Composer
+/vendor/
+composer.lock
+
+# WordPress local config & secrets
+wp-config.php
+wp-config-local.php
+.env
+.env.*
+
+# WordPress content that should not be committed for demo
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
+wp-content/backup*/
+wp-content/backups/
+wp-content/wflogs/
+
+# Backup / dumps
+*.sql
+*.sqlite
+*.sqlite3
+*.bak
+*.zip
+*.tar
+*.tar.gz
+
+# PHPStudy / local server artifacts
+phpstudy/
+
